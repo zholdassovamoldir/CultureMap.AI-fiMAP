@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>CultureMap.AI — AI Madeniet</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <!-- === Навигация === -->
+  <nav class="navbar">
+    <div class="navbar-content">
+      <div class="navbar-left">
+        <img src="/static/logo.png" alt="logo" class="logo" onerror="this.style.display='none'">
+        <div class="navbar-title">
+          <h1>🎭 AI Madeniet</h1>
+          <p class="subtitle">AI Аналитика Культуры</p>
+        </div>
+      </div>
+      <div class="navbar-right">
+        <button id="locate-btn" class="nav-btn">📍 Мое местоположение</button>
+        <button id="theme-toggle" class="nav-btn">🌗</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- === Основной блок === -->
+  <section id="map-section">
+    <div id="map"></div>
+    <div id="info-box">
+      <h3>📍 Информация о районе</h3>
+      <p id="address">Нажмите на карту, чтобы выбрать район</p>
+
+      <h4>🎨 Найденные объекты:</h4>
+      <div id="places-box">
+        <ul id="places"></ul>
+      </div>
+
+      <h4>🤖 Анализ AI:</h4>
+      <div id="ai" class="fade-in"></div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 AI Madeniet | AI-панель культурных трендов
+  </footer>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="/static/main.js"></script>
+</body>
+</html>
