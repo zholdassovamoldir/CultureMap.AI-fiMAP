@@ -185,3 +185,8 @@ footer {
   #map-section { flex-direction: column; }
   #map { height: 60vh; }
 }
+.leaflet-control-custom:hover {
+  background-color: #f0f0f0 !important;
+  transform: scale(1.05);
+  transition: all 0.2s ease;
+}
